@@ -1,0 +1,53 @@
+{
+  "unit": "USD per 1,000,000 tokens",
+  "checked": "2026-12-28",
+  "sources": {
+    "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "OpenAI": "https://developers.openai.com/api/docs/pricing",
+    "DeepSeek": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "Z.ai": "https://docs.z.ai/guides/overview/pricing",
+    "OakLM": "https://oaklm.com/prices.json"
+  },
+  "used": {
+    "claude-fable-5-2": { "name": "Claude Fable 5.2", "input": 8, "write": 10, "writeHour": 16, "cached": 0.2, "output": 40, "fast": 2 },
+    "claude-fable-5-1": { "name": "Claude Fable 5.1", "input": 10, "write": 12.5, "writeHour": 20, "cached": 0.25, "output": 50 },
+    "claude-fable-5": { "name": "Claude Fable 5", "input": 10, "write": 12.5, "writeHour": 20, "cached": 1, "output": 50 },
+    "claude-opus-5-6": { "name": "Claude Opus 5.6", "input": 4, "write": 5, "writeHour": 8, "cached": 0.2, "output": 20, "fast": 2 },
+    "claude-opus-5-5": { "name": "Claude Opus 5.5", "input": 4, "write": 5, "writeHour": 8, "cached": 0.2, "output": 20, "fast": 2 },
+    "claude-opus-5": { "name": "Claude Opus 5", "input": 5, "write": 6.25, "writeHour": 10, "cached": 0.5, "output": 25, "fast": 2 },
+    "claude-opus-4-8": { "name": "Claude Opus 4.8", "input": 5, "write": 6.25, "writeHour": 10, "cached": 0.5, "output": 25 },
+    "claude-opus-4-7": { "name": "Claude Opus 4.7", "input": 5, "write": 6.25, "writeHour": 10, "cached": 0.5, "output": 25 },
+    "claude-opus-4-6": { "name": "Claude Opus 4.6", "input": 5, "write": 6.25, "writeHour": 10, "cached": 0.5, "output": 25 },
+    "claude-opus-4-5": { "name": "Claude Opus 4.5", "input": 5, "write": 6.25, "writeHour": 10, "cached": 0.5, "output": 25 },
+    "claude-sonnet-5-6": { "name": "Claude Sonnet 5.6", "input": 2, "write": 2.5, "writeHour": 4, "cached": 0.1, "output": 10 },
+    "claude-sonnet-5-5": { "name": "Claude Sonnet 5.5", "input": 2, "write": 2.5, "writeHour": 4, "cached": 0.1, "output": 10 },
+    "claude-sonnet-5": { "name": "Claude Sonnet 5", "input": 2, "write": 2.5, "writeHour": 4, "cached": 0.2, "output": 10 },
+    "claude-sonnet-4-6": { "name": "Claude Sonnet 4.6", "input": 3, "write": 3.75, "writeHour": 6, "cached": 0.3, "output": 15 },
+    "claude-sonnet-4-5": { "name": "Claude Sonnet 4.5", "input": 3, "write": 3.75, "writeHour": 6, "cached": 0.3, "output": 15 },
+    "claude-haiku-5-5": { "name": "Claude Haiku 5.5", "input": 0.1, "write": 0.125, "writeHour": 0.2, "cached": 0.01, "output": 0.5, "over": 100000, "long": { "input": 0.5, "write": 0.625, "writeHour": 1, "cached": 0.05, "output": 2.5 } },
+    "claude-haiku-4-5": { "name": "Claude Haiku 4.5", "input": 1, "write": 1.25, "writeHour": 2, "cached": 0.1, "output": 5 },
+    "gpt-6.3-astra": { "name": "GPT-6.3 Astra", "input": 8, "write": 10, "cached": 0.4, "output": 40, "over": 272000, "long": { "input": 16, "write": 20, "cached": 0.8, "output": 60 } },
+    "gpt-6.2-astra": { "name": "GPT-6.2 Astra", "input": 8, "write": 10, "cached": 0.4, "output": 40, "over": 272000, "long": { "input": 16, "write": 20, "cached": 0.8, "output": 60 } },
+    "gpt-6-astra": { "name": "GPT-6 Astra", "input": 10, "write": 12.5, "cached": 1, "output": 50, "over": 272000, "long": { "input": 20, "write": 25, "cached": 2, "output": 75 } },
+    "gpt-6.2-sol": { "name": "GPT-6.2 Sol", "input": 2, "write": 2.5, "cached": 0.1, "output": 10, "over": 272000, "long": { "input": 4, "write": 5, "cached": 0.2, "output": 15 } },
+    "gpt-6.1-sol": { "name": "GPT-6.1 Sol", "input": 2, "write": 2.5, "cached": 0.1, "output": 10, "over": 272000, "long": { "input": 4, "write": 5, "cached": 0.2, "output": 15 } },
+    "gpt-6-sol": { "name": "GPT-6 Sol", "input": 2, "write": 2.5, "cached": 0.2, "output": 10, "over": 272000, "long": { "input": 4, "write": 5, "cached": 0.4, "output": 15 } },
+    "gpt-6.1-terra": { "name": "GPT-6.1 Terra", "input": 1, "write": 1.25, "cached": 0.05, "output": 5, "over": 272000, "long": { "input": 2, "write": 2.5, "cached": 0.1, "output": 7.5 } },
+    "gpt-6-luna": { "name": "GPT-6 Luna", "input": 0.1, "write": 0.125, "cached": 0.01, "output": 0.5, "over": 272000, "long": { "input": 0.2, "write": 0.25, "cached": 0.02, "output": 0.75 } },
+    "gpt-5.6-sol": { "name": "GPT-5.6 Sol", "input": 5, "write": 6.25, "cached": 0.5, "output": 30, "over": 272000, "long": { "input": 10, "write": 12.5, "cached": 1, "output": 45 } },
+    "gpt-5.6-terra": { "name": "GPT-5.6 Terra", "input": 2, "write": 2.5, "cached": 0.2, "output": 12, "over": 272000, "long": { "input": 4, "write": 5, "cached": 0.4, "output": 18 } },
+    "gpt-5.6-luna": { "name": "GPT-5.6 Luna", "input": 0.2, "write": 0.25, "cached": 0.02, "output": 1.2, "over": 272000, "long": { "input": 0.4, "write": 0.5, "cached": 0.04, "output": 1.8 } },
+    "gpt-5.5": { "name": "GPT-5.5", "input": 5, "cached": 0.5, "output": 30, "over": 272000, "long": { "input": 10, "cached": 1, "output": 45 } },
+    "gpt-5.4": { "name": "GPT-5.4", "input": 2.5, "cached": 0.25, "output": 15, "over": 272000, "long": { "input": 5, "cached": 0.5, "output": 22.5 } },
+    "gpt-5.4-mini": { "name": "GPT-5.4 mini", "input": 0.75, "cached": 0.075, "output": 4.5 },
+    "gpt-5.4-nano": { "name": "GPT-5.4 nano", "input": 0.2, "cached": 0.02, "output": 1.25 },
+    "gpt-5.3-codex": { "name": "GPT-5.3 Codex", "input": 1.75, "cached": 0.175, "output": 14 },
+    "gpt-5.2": { "name": "GPT-5.2", "input": 1.75, "cached": 0.175, "output": 14 },
+    "gpt-5.1": { "name": "GPT-5.1", "input": 1.25, "cached": 0.125, "output": 10 }
+  },
+  "others": [
+    { "name": "DeepSeek Flash 4.1 Cyber", "adds": 2000, "oaklm": { "input": 0.12, "cached": 0.0029, "output": 0.3 } },
+    { "name": "DeepSeek V4.1 Flash 1214", "maker": { "who": "DeepSeek, off-peak", "input": 0.15, "cached": 0.003, "output": 0.6 }, "oaklm": { "input": 0.018, "cached": 0.0015, "output": 0.09 } },
+    { "name": "GLM 5.3", "maker": { "who": "Z.ai", "input": 1.4, "cached": 0.26, "output": 4.4 }, "oaklm": { "input": 0.075, "cached": 0.0215, "output": 0.7 } }
+  ]
+}
