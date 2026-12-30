@@ -48,6 +48,6 @@
   "others": [
     { "name": "DeepSeek Flash 4.1 Cyber", "adds": 2000, "oaklm": { "input": 0.12, "cached": 0.0029, "output": 0.3 } },
     { "name": "DeepSeek V4.1 Flash 1214", "maker": { "who": "DeepSeek, off-peak", "input": 0.15, "cached": 0.003, "output": 0.6 }, "oaklm": { "input": 0.018, "cached": 0.0015, "output": 0.09 } },
-    { "name": "GLM 5.3", "maker": { "who": "Z.ai", "input": 1.4, "cached": 0.26, "output": 4.4 }, "oaklm": { "input": 0.075, "cached": 0.0215, "output": 0.7 } }
+    { "name": "GLM 5.3", "maker": { "who": "Z.ai", "input": 1.4, "cached": 0.26, "output": 4.4 }, "oaklm": { "input": 0.075, "cached": 0.023, "output": 0.72 } }
   ]
 }
