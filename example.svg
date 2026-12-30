@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="472" height="674" viewBox="0 0 472 674" role="img" aria-label="Token receipt">
-<polygon points="0.0,8 16.9,0 33.7,8 50.6,0 67.4,8 84.3,0 101.1,8 118.0,0 134.9,8 151.7,0 168.6,8 185.4,0 202.3,8 219.1,0 236.0,8 252.9,0 269.7,8 286.6,0 303.4,8 320.3,0 337.1,8 354.0,0 370.9,8 387.7,0 404.6,8 421.4,0 438.3,8 455.1,0 472.0,8 472.0,666 455.1,674 438.3,666 421.4,674 404.6,666 387.7,674 370.9,666 354.0,674 337.1,666 320.3,674 303.4,666 286.6,674 269.7,666 252.9,674 236.0,666 219.1,674 202.3,666 185.4,674 168.6,666 151.7,674 134.9,666 118.0,674 101.1,666 84.3,674 67.4,666 50.6,674 33.7,666 16.9,674 0.0,666" fill="#f4f1e6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="652" viewBox="0 0 472 652" role="img" aria-label="Token receipt">
+<polygon points="0.0,8 16.9,0 33.7,8 50.6,0 67.4,8 84.3,0 101.1,8 118.0,0 134.9,8 151.7,0 168.6,8 185.4,0 202.3,8 219.1,0 236.0,8 252.9,0 269.7,8 286.6,0 303.4,8 320.3,0 337.1,8 354.0,0 370.9,8 387.7,0 404.6,8 421.4,0 438.3,8 455.1,0 472.0,8 472.0,644 455.1,652 438.3,644 421.4,652 404.6,644 387.7,652 370.9,644 354.0,652 337.1,644 320.3,652 303.4,644 286.6,652 269.7,644 252.9,652 236.0,644 219.1,652 202.3,644 185.4,652 168.6,644 151.7,652 134.9,644 118.0,652 101.1,644 84.3,652 67.4,644 50.6,652 33.7,644 16.9,652 0.0,644" fill="#f4f1e6"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1c241d">
 <text x="28" y="46" font-weight="700">                TOKEN RECEIPT</text>
-<text x="28" y="68">          28 Nov 2026 to 28 Dec 2026</text>
+<text x="28" y="68">          1 Dec 2026 to 31 Dec 2026</text>
 <text x="28" y="90">----------------------------------------------</text>
 <text x="28" y="112">New input                                6.52M</text>
 <text x="28" y="134">Cache writes                             23.5M</text>
@@ -17,16 +17,15 @@
 <text x="28" y="332" font-weight="700">AT API PRICES                          $225.03</text>
 <text x="28" y="354">----------------------------------------------</text>
 <text x="28" y="376" font-weight="700">THE SAME TOKENS WITH           maker     OakLM</text>
-<text x="28" y="398">DeepSeek Flash 4.1 Cyber           -     $8.35</text>
-<text x="28" y="420">DeepSeek V4.1 Flash 1214       $8.74     $1.80</text>
-<text x="28" y="442">GLM 5.3                      $214.47    $17.89</text>
-<text x="28" y="464">----------------------------------------------</text>
-<text x="28" y="486">Prices per token, checked 28 Dec 2026. A</text>
-<text x="28" y="508">subscription costs something else. Another</text>
-<text x="28" y="530">model can need more tokens for the same work</text>
-<text x="28" y="552">and can answer worse. OakLM made this tool and</text>
-<text x="28" y="574">sells the models in the second list.</text>
+<text x="28" y="398">DeepSeek V4.1 Flash 1214       $8.75     $1.80</text>
+<text x="28" y="420">GLM 5.3                      $214.51    $18.87</text>
+<text x="28" y="442">----------------------------------------------</text>
+<text x="28" y="464">Prices per token, checked 30 Dec 2026. A</text>
+<text x="28" y="486">subscription costs something else. Another</text>
+<text x="28" y="508">model can need more tokens for the same work</text>
+<text x="28" y="530">and can answer worse. OakLM made this tool and</text>
+<text x="28" y="552">sells the models in the second list.</text>
 
-<text x="28" y="618">        github.com/oaklm/token-receipt</text>
+<text x="28" y="596">        github.com/oaklm/token-receipt</text>
 </g>
 </svg>

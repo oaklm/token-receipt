@@ -73,10 +73,10 @@ test('the costs follow the price lists', () => {
   const flash = receipt.others.find(({ name }) => name === 'DeepSeek V4.1 Flash 1214')
   near(flash.maker, 1.281 * 0.15 + 1.36 * 0.003 + 0.106 * 0.6)
   near(flash.oaklm, 1.281 * 0.018 + 1.36 * 0.0015 + 0.106 * 0.09)
-  // The first one adds 2,000 tokens to each of the six requests: 1,293,000 new ones.
-  const cyber = receipt.others[0]
-  assert.equal(cyber.maker, undefined)
-  near(cyber.oaklm, 1.293 * 0.12 + 1.36 * 0.0029 + 0.106 * 0.3)
+  // A model can add input of its own. 2,000 tokens for each of the six requests make 1,293,000 new ones.
+  const [more] = receiptOf(answers, { ...prices, others: [{ name: 'Synthetic', adds: 2000, oaklm: { input: 0.12, cached: 0.0029, output: 0.3 } }] }).others
+  assert.equal(more.maker, undefined)
+  near(more.oaklm, 1.293 * 0.12 + 1.36 * 0.0029 + 0.106 * 0.3)
 })
 
 test('names with a date, a provider or a window mean the same model', () => {

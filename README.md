@@ -6,7 +6,7 @@ Prints a receipt for the tokens that Claude Code and Codex used on your computer
 npx @oaklm/receipt
 ```
 
-<img src="https://raw.githubusercontent.com/oaklm/token-receipt/main/example.svg" alt="A receipt for 628 million tokens: $225.03 at API prices, $8.35 with DeepSeek Flash 4.1 Cyber" width="420">
+<img src="https://raw.githubusercontent.com/oaklm/token-receipt/main/example.svg" alt="A receipt for 628 million tokens: $225.03 at API prices, $1.80 with DeepSeek V4.1 Flash 1214" width="420">
 
 *The numbers in this picture are made up. Yours come from your own logs.*
 
@@ -30,8 +30,8 @@ You need Node.js 20 or newer. If you use `CLAUDE_CONFIG_DIR` or `CODEX_HOME`, it
 
 - Each answer counts once, also when the log repeats it. Sub-agents count too.
 - New input, cache writes, cached input and output each have their own price. Long requests cost more on the models where the maker says so, and so do one-hour cache writes and Claude's fast mode.
-- With another model, a cache write counts as plain new input. DeepSeek Flash 4.1 Cyber adds about 2,000 input tokens of its own to each request, and the receipt counts them.
-- DeepSeek's own prices are the off-peak ones. It sells no Cyber version, so that line has no maker's price.
+- With another model, a cache write counts as plain new input.
+- DeepSeek's own prices are the off-peak ones.
 - A model without a known price is named and left out of the sum.
 
 All prices are in [`prices.json`](https://github.com/oaklm/token-receipt/blob/main/prices.json), with their sources and the date of the last check.
