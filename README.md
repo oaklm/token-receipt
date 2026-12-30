@@ -3,10 +3,10 @@
 Prints a receipt for the tokens that Claude Code and Codex used on your computer: what they cost at API prices, and what the same tokens cost with other models.
 
 ```bash
-npx github:oaklm/token-receipt
+npx @oaklm/receipt
 ```
 
-<img src="example.svg" alt="A receipt for 628 million tokens: $225.03 at API prices, $8.35 with DeepSeek Flash 4.1 Cyber" width="420">
+<img src="https://raw.githubusercontent.com/oaklm/token-receipt/main/example.svg" alt="A receipt for 628 million tokens: $225.03 at API prices, $8.35 with DeepSeek Flash 4.1 Cyber" width="420">
 
 *The numbers in this picture are made up. Yours come from your own logs.*
 
@@ -14,7 +14,7 @@ This tool is by [OakLM](https://oaklm.com). We sell the models in the second lis
 
 ## Your logs stay on your computer
 
-It opens no network connection. It reads the log files that Claude Code and Codex already keep on your disk and uses only the model name, the time and the token counts. It has no dependencies, and you can read all of it in [`receipt.mjs`](receipt.mjs) and [`lib.mjs`](lib.mjs).
+It opens no network connection. It reads the log files that Claude Code and Codex already keep on your disk and uses only the model name, the time and the token counts. It has no dependencies, and you can read all of it in [`receipt.mjs`](https://github.com/oaklm/token-receipt/blob/main/receipt.mjs) and [`lib.mjs`](https://github.com/oaklm/token-receipt/blob/main/lib.mjs).
 
 ## Options
 
@@ -34,7 +34,7 @@ You need Node.js 20 or newer. If you use `CLAUDE_CONFIG_DIR` or `CODEX_HOME`, it
 - DeepSeek's own prices are the off-peak ones. It sells no Cyber version, so that line has no maker's price.
 - A model without a known price is named and left out of the sum.
 
-All prices are in [`prices.json`](prices.json), with their sources and the date of the last check.
+All prices are in [`prices.json`](https://github.com/oaklm/token-receipt/blob/main/prices.json), with their sources and the date of the last check.
 
 ## What it does not tell you
 

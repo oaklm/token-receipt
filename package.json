@@ -1,5 +1,5 @@
 {
-  "name": "token-receipt",
+  "name": "@oaklm/receipt",
   "version": "1.0.0",
   "description": "Prints a receipt for the tokens Claude Code and Codex used on your computer, and what the same tokens cost with other models.",
   "type": "module",
@@ -8,7 +8,9 @@
   "scripts": { "test": "node --test" },
   "engines": { "node": ">=20" },
   "repository": { "type": "git", "url": "git+https://github.com/oaklm/token-receipt.git" },
-  "homepage": "https://github.com/oaklm/token-receipt",
-  "license": "MIT",
-  "private": true
+  "homepage": "https://github.com/oaklm/token-receipt#readme",
+  "bugs": "https://github.com/oaklm/token-receipt/issues",
+  "keywords": ["claude-code", "codex", "tokens", "usage", "cost", "receipt", "cli"],
+  "author": "OakLM <support@oaklm.com> (https://oaklm.com)",
+  "license": "MIT"
 }

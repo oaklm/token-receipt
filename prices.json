@@ -1,6 +1,6 @@
 {
   "unit": "USD per 1,000,000 tokens",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "sources": {
     "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
     "OpenAI": "https://developers.openai.com/api/docs/pricing",
